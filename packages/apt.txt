@@ -1,0 +1,13 @@
+build-essential
+firefox
+fzf
+gh
+gzip
+ripgrep
+sqlite3
+sqlitebrowser
+unzip
+lazygit
+tmux
+nodejs
+tree-sitter-cli

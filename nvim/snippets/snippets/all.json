@@ -1,0 +1,13 @@
+{
+  "New JSON snippet": {
+    "prefix": "snip",
+    "body": [
+        "\"${1:Snippet name}\": {",
+        "\"prefix\": \"${2:prefix}\",",
+        "\"body\": [",
+        "\t${3:content}",
+        "]",
+        "}"
+    ]
+  }
+}
