@@ -2,7 +2,6 @@ curl
 build-essential
 fzf
 gh
-gzip
 ripgrep
 sqlite3
 sqlitebrowser
