@@ -1,0 +1,10 @@
+require("config.monitors");
+require("config.autostart");
+require("config.env-variables");
+require("config.decorations");
+require("config.animations");
+require("config.layout");
+require("config.misc");
+require("config.input")
+require("config.keybindings");
+require("config.window");

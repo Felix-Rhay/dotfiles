@@ -22,9 +22,11 @@ install_packages() {
     elif command -v pacman &> /dev/null; then
         echo "🏔 Arch Linux detected"
 
-        sudo pacman -Sy --needed --noconfirm
+        sudo pacman -Syu --needed --noconfirm
 
         sudo pacman -S --needed --noconfirm $(cat "$REPO_DIR/packages/pacman.txt")
+
+        bash "$REPO_DIR/install-yay.sh"
 
     else
         echo "❌ Unsupported distribution"
@@ -37,10 +39,11 @@ install_packages() {
 # Install applications
 ########################################
 
-install_packages
-
-bash "$REPO_DIR/install-nvim.sh"
-bash "$REPO_DIR/install-lazygit.sh"
+# install_packages
+#
+# bash "$REPO_DIR/install-nvim.sh"
+# bash "$REPO_DIR/install-lazygit.sh"
+# bash "$REPO_DIR/install-tpm.sh"
 
 
 ########################################
@@ -54,6 +57,10 @@ mkdir -p ~/.config
 ln -sfn "$REPO_DIR/nvim" ~/.config/nvim
 ln -sfn "$REPO_DIR/tmux/tmux.conf" ~/.tmux.conf
 ln -sfn "$REPO_DIR/bash/.bashrc" ~/.bashrc
+ln -sfn "$REPO_DIR/hypr" ~/.config/hypr
+ln -sfn "$REPO_DIR/hyprpaper" ~/.config/hyprpaper
+ln -sfn "$REPO_DIR/yay" ~/.config/yay
+ln -sfn "$REPO_DIR/tmux/plugins/tpm" ~/.config/tmux/plugins/tpm
 
 ########################################
 # Finish

@@ -1,0 +1,16 @@
+firefox
+curl
+fzf
+ripgrep
+tmux
+nodejs
+tree-sitter-cli
+hyprpaper
+unzip
+base-devel
+nodejs
+npm
+brightnessctl
+bluez 
+bluez-utils
+spotify-launcher

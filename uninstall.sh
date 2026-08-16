@@ -21,12 +21,13 @@ remove_link() {
     fi
 }
 
-
 remove_link "$HOME/.config/nvim"
 remove_link "$HOME/.tmux.conf"
 remove_link "$HOME/.bashrc"
-remove_link "$HOME/.gitconfig"
-
+remove_link "$HOME/.config/hypr"
+remove_link "$HOME/.config/hyprpaper"
+remove_link "$HOME/.config/yay"
+remove_link "$HOME/.config/tmux/plugins/tpm"
 
 ########################################
 # Remove installed programs
